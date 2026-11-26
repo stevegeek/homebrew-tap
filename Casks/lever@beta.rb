@@ -1,25 +1,25 @@
 # Pre-release channel, maintained by hand (GoReleaser skips the tap for
 # pre-releases). Install: brew install stevegeek/tap/lever@beta
 cask "lever@beta" do
-  version "1.0.0-beta.4"
+  version "1.0.0-beta.13"
 
   on_macos do
     on_arm do
-      sha256 "19a785750d7ee61f8c42969552ae634ed7c1d2dd6280d0e72613ec7649625bac"
+      sha256 "837b7140edf1adaffa8bc27300564b3616d3769a01f42fb93425836b1324641f"
       url "https://github.com/stevegeek/lever/releases/download/v#{version}/lever_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6581f34c5baa017bd09431098826d4f3c442874d3775127a5aac34c0de897cb1"
+      sha256 "9e0b1f9b1dc9f69e905a198aef9b05d5a016ce9e2df20bf71430395f851aa367"
       url "https://github.com/stevegeek/lever/releases/download/v#{version}/lever_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "904da9ca8a820f17bf810babb849bdf0a0d5d40b9013747138d77ef55d6569aa"
+      sha256 "51ee01c0e2655b5e8dc8bf21b8c732bf8e5f221e537e34129d1cc06209c20cfe"
       url "https://github.com/stevegeek/lever/releases/download/v#{version}/lever_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "32a056654af2b31b84c51dde670ba249b3e05c32997fb79789ae9262d3b82419"
+      sha256 "492b6059fbd03945f4846d92c407ecb4c535544fb9fa24ffee087614abe44ef2"
       url "https://github.com/stevegeek/lever/releases/download/v#{version}/lever_#{version}_linux_amd64.tar.gz"
     end
   end
